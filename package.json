@@ -1,0 +1,14 @@
+{
+  "name": "ruochu-hook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "硬件遥测曲线与长任务通知推送台（Cloudflare Workers + D1 / Node.js 26 SQLite 双运行时）",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/hook.test.mjs",
+    "preview": "node local-server.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
